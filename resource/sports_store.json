@@ -1,0 +1,354 @@
+{
+    "categories": [
+        {
+            "name": "Кроссовки",
+            "products": [
+                {
+                    "name": "Air Max 270",
+                    "brand": "Nike",
+                    "price": 12990.0,
+                    "discount": 15,
+                    "sales": [
+                        {"quantity": 1, "date": "2025-01-10"},
+                        {"quantity": 2, "date": "2025-01-12"},
+                        {"quantity": 1, "date": "2025-01-15"},
+                        {"quantity": 1, "date": "2025-01-18"},
+                        {"quantity": 2, "date": "2025-01-20"}
+                    ]
+                },
+                {
+                    "name": "UltraBoost 22",
+                    "brand": "Adidas",
+                    "price": 14990.0,
+                    "discount": 10,
+                    "sales": [
+                        {"quantity": 1, "date": "2025-01-05"},
+                        {"quantity": 1, "date": "2025-01-08"},
+                        {"quantity": 2, "date": "2025-01-14"},
+                        {"quantity": 1, "date": "2025-01-19"},
+                        {"quantity": 1, "date": "2025-01-22"}
+                    ]
+                },
+                {
+                    "name": "Fresh Foam 1080",
+                    "brand": "New Balance",
+                    "price": 11990.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 2, "date": "2025-01-07"},
+                        {"quantity": 1, "date": "2025-01-11"},
+                        {"quantity": 1, "date": "2025-01-16"},
+                        {"quantity": 3, "date": "2025-01-21"},
+                        {"quantity": 1, "date": "2025-01-23"}
+                    ]
+                },
+                {
+                    "name": "Gel-Kayano 29",
+                    "brand": "Asics",
+                    "price": 13990.0,
+                    "discount": 20,
+                    "sales": [
+                        {"quantity": 1, "date": "2025-01-09"},
+                        {"quantity": 2, "date": "2025-01-13"},
+                        {"quantity": 1, "date": "2025-01-17"},
+                        {"quantity": 1, "date": "2025-01-20"},
+                        {"quantity": 2, "date": "2025-01-24"}
+                    ]
+                },
+                {
+                    "name": "Pegasus 39",
+                    "brand": "Nike",
+                    "price": 9990.0,
+                    "discount": 5,
+                    "sales": [
+                        {"quantity": 3, "date": "2025-01-06"},
+                        {"quantity": 1, "date": "2025-01-10"},
+                        {"quantity": 1, "date": "2025-01-15"},
+                        {"quantity": 2, "date": "2025-01-19"},
+                        {"quantity": 1, "date": "2025-01-22"}
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Футбольная экипировка",
+            "products": [
+                {
+                    "name": "Футбольный мяч Tiro",
+                    "brand": "Adidas",
+                    "price": 3990.0,
+                    "discount": 25,
+                    "sales": [
+                        {"quantity": 4, "date": "2025-01-08"},
+                        {"quantity": 2, "date": "2025-01-12"},
+                        {"quantity": 3, "date": "2025-01-16"},
+                        {"quantity": 2, "date": "2025-01-19"},
+                        {"quantity": 5, "date": "2025-01-23"}
+                    ]
+                },
+                {
+                    "name": "Бутсы Phantom GT",
+                    "brand": "Nike",
+                    "price": 8990.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 1, "date": "2025-01-07"},
+                        {"quantity": 1, "date": "2025-01-11"},
+                        {"quantity": 2, "date": "2025-01-15"},
+                        {"quantity": 1, "date": "2025-01-20"},
+                        {"quantity": 1, "date": "2025-01-24"}
+                    ]
+                },
+                {
+                    "name": "Щитки Predator",
+                    "brand": "Adidas",
+                    "price": 1990.0,
+                    "discount": 30,
+                    "sales": [
+                        {"quantity": 3, "date": "2025-01-09"},
+                        {"quantity": 4, "date": "2025-01-13"},
+                        {"quantity": 2, "date": "2025-01-17"},
+                        {"quantity": 5, "date": "2025-01-21"},
+                        {"quantity": 3, "date": "2025-01-25"}
+                    ]
+                },
+                {
+                    "name": "Перчатки вратарские",
+                    "brand": "Reusch",
+                    "price": 3490.0,
+                    "discount": 10,
+                    "sales": [
+                        {"quantity": 1, "date": "2025-01-10"},
+                        {"quantity": 1, "date": "2025-01-14"},
+                        {"quantity": 2, "date": "2025-01-18"},
+                        {"quantity": 1, "date": "2025-01-22"},
+                        {"quantity": 2, "date": "2025-01-26"}
+                    ]
+                },
+                {
+                    "name": "Гетры футбольные",
+                    "brand": "Joma",
+                    "price": 890.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 6, "date": "2025-01-11"},
+                        {"quantity": 4, "date": "2025-01-15"},
+                        {"quantity": 5, "date": "2025-01-19"},
+                        {"quantity": 3, "date": "2025-01-22"},
+                        {"quantity": 7, "date": "2025-01-24"}
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Тренажёры и фитнес",
+            "products": [
+                {
+                    "name": "Гантели 2x5 кг",
+                    "brand": "SportLife",
+                    "price": 2490.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 3, "date": "2025-01-06"},
+                        {"quantity": 2, "date": "2025-01-10"},
+                        {"quantity": 4, "date": "2025-01-14"},
+                        {"quantity": 2, "date": "2025-01-18"},
+                        {"quantity": 3, "date": "2025-01-22"}
+                    ]
+                },
+                {
+                    "name": "Коврик для йоги",
+                    "brand": "YogaPro",
+                    "price": 1490.0,
+                    "discount": 15,
+                    "sales": [
+                        {"quantity": 5, "date": "2025-01-07"},
+                        {"quantity": 3, "date": "2025-01-11"},
+                        {"quantity": 4, "date": "2025-01-15"},
+                        {"quantity": 6, "date": "2025-01-19"},
+                        {"quantity": 3, "date": "2025-01-23"}
+                    ]
+                },
+                {
+                    "name": "Эспандер грудной",
+                    "brand": "Ironman",
+                    "price": 990.0,
+                    "discount": 20,
+                    "sales": [
+                        {"quantity": 4, "date": "2025-01-08"},
+                        {"quantity": 5, "date": "2025-01-12"},
+                        {"quantity": 3, "date": "2025-01-16"},
+                        {"quantity": 4, "date": "2025-01-20"},
+                        {"quantity": 2, "date": "2025-01-24"}
+                    ]
+                },
+                {
+                    "name": "Скакалка профессиональная",
+                    "brand": "CrossFit",
+                    "price": 690.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 8, "date": "2025-01-09"},
+                        {"quantity": 6, "date": "2025-01-13"},
+                        {"quantity": 7, "date": "2025-01-17"},
+                        {"quantity": 5, "date": "2025-01-21"},
+                        {"quantity": 9, "date": "2025-01-25"}
+                    ]
+                },
+                {
+                    "name": "Фитбол 65 см",
+                    "brand": "SportElite",
+                    "price": 1890.0,
+                    "discount": 10,
+                    "sales": [
+                        {"quantity": 2, "date": "2025-01-10"},
+                        {"quantity": 1, "date": "2025-01-14"},
+                        {"quantity": 3, "date": "2025-01-18"},
+                        {"quantity": 2, "date": "2025-01-22"},
+                        {"quantity": 2, "date": "2025-01-26"}
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Спортивная одежда",
+            "products": [
+                {
+                    "name": "Футболка тренировочная",
+                    "brand": "Nike",
+                    "price": 2490.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 5, "date": "2025-01-05"},
+                        {"quantity": 4, "date": "2025-01-09"},
+                        {"quantity": 6, "date": "2025-01-13"},
+                        {"quantity": 3, "date": "2025-01-17"},
+                        {"quantity": 7, "date": "2025-01-21"}
+                    ]
+                },
+                {
+                    "name": "Шорты беговые",
+                    "brand": "Adidas",
+                    "price": 1990.0,
+                    "discount": 25,
+                    "sales": [
+                        {"quantity": 4, "date": "2025-01-06"},
+                        {"quantity": 3, "date": "2025-01-10"},
+                        {"quantity": 5, "date": "2025-01-14"},
+                        {"quantity": 2, "date": "2025-01-18"},
+                        {"quantity": 4, "date": "2025-01-22"}
+                    ]
+                },
+                {
+                    "name": "Лосины для фитнеса",
+                    "brand": "UnderArmour",
+                    "price": 3490.0,
+                    "discount": 10,
+                    "sales": [
+                        {"quantity": 3, "date": "2025-01-07"},
+                        {"quantity": 2, "date": "2025-01-11"},
+                        {"quantity": 4, "date": "2025-01-15"},
+                        {"quantity": 3, "date": "2025-01-19"},
+                        {"quantity": 2, "date": "2025-01-23"}
+                    ]
+                },
+                {
+                    "name": "Худи утеплённое",
+                    "brand": "Reebok",
+                    "price": 4990.0,
+                    "discount": 30,
+                    "sales": [
+                        {"quantity": 2, "date": "2025-01-08"},
+                        {"quantity": 1, "date": "2025-01-12"},
+                        {"quantity": 3, "date": "2025-01-16"},
+                        {"quantity": 1, "date": "2025-01-20"},
+                        {"quantity": 2, "date": "2025-01-24"}
+                    ]
+                },
+                {
+                    "name": "Носки спортивные (2 пары)",
+                    "brand": "Nike",
+                    "price": 890.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 10, "date": "2025-01-09"},
+                        {"quantity": 8, "date": "2025-01-13"},
+                        {"quantity": 12, "date": "2025-01-17"},
+                        {"quantity": 9, "date": "2025-01-21"},
+                        {"quantity": 15, "date": "2025-01-25"}
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Аксессуары",
+            "products": [
+                {
+                    "name": "Бутылка для воды",
+                    "brand": "HydraCell",
+                    "price": 990.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 7, "date": "2025-01-06"},
+                        {"quantity": 5, "date": "2025-01-10"},
+                        {"quantity": 8, "date": "2025-01-14"},
+                        {"quantity": 6, "date": "2025-01-18"},
+                        {"quantity": 9, "date": "2025-01-22"}
+                    ]
+                },
+                {
+                    "name": "Повязка на голову",
+                    "brand": "Nike",
+                    "price": 590.0,
+                    "discount": 15,
+                    "sales": [
+                        {"quantity": 6, "date": "2025-01-07"},
+                        {"quantity": 4, "date": "2025-01-11"},
+                        {"quantity": 7, "date": "2025-01-15"},
+                        {"quantity": 5, "date": "2025-01-19"},
+                        {"quantity": 8, "date": "2025-01-23"}
+                    ]
+                },
+                {
+                    "name": "Сумка спортивная",
+                    "brand": "Adidas",
+                    "price": 2990.0,
+                    "discount": 20,
+                    "sales": [
+                        {"quantity": 2, "date": "2025-01-08"},
+                        {"quantity": 3, "date": "2025-01-12"},
+                        {"quantity": 1, "date": "2025-01-16"},
+                        {"quantity": 4, "date": "2025-01-20"},
+                        {"quantity": 2, "date": "2025-01-24"}
+                    ]
+                },
+                {
+                    "name": "Фитнес-браслет",
+                    "brand": "Xiaomi",
+                    "price": 3490.0,
+                    "discount": 0,
+                    "sales": [
+                        {"quantity": 3, "date": "2025-01-09"},
+                        {"quantity": 2, "date": "2025-01-13"},
+                        {"quantity": 4, "date": "2025-01-17"},
+                        {"quantity": 3, "date": "2025-01-21"},
+                        {"quantity": 5, "date": "2025-01-25"}
+                    ]
+                },
+                {
+                    "name": "Шапка спортивная",
+                    "brand": "New Balance",
+                    "price": 1490.0,
+                    "discount": 25,
+                    "sales": [
+                        {"quantity": 4, "date": "2025-01-10"},
+                        {"quantity": 3, "date": "2025-01-14"},
+                        {"quantity": 5, "date": "2025-01-18"},
+                        {"quantity": 2, "date": "2025-01-22"},
+                        {"quantity": 4, "date": "2025-01-26"}
+                    ]
+                }
+            ]
+        }
+    ]
+}

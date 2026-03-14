@@ -1,0 +1,287 @@
+2026-03-13T16:52:41+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:52:44+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fdda76ff-c2e7-4506-9a1c-435832e84a8f\sentry_289.py
+2026-03-13T16:52:44+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fdda76ff-c2e7-4506-9a1c-435832e84a8f\sentry_289.py Ошибка: Expecting value: line 1 column 1 (char 0)
+2026-03-13T16:52:44+0300 Окно выполнения: Процесс 1: ERROR:  ["Expecting value: line 1 column 1 (char 0)"]
+2026-03-13T16:52:56+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:53:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:53:07+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\17b04b28-ec45-46a7-91a8-716676d8914a\sentry_289.py
+2026-03-13T16:53:08+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\17b04b28-ec45-46a7-91a8-716676d8914a\sentry_289.py Ошибка: Expecting value: line 1 column 1 (char 0)
+2026-03-13T16:53:08+0300 Окно выполнения: Процесс 1: ERROR:  ["Expecting value: line 1 column 1 (char 0)"]
+2026-03-13T16:53:11+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:53:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:53:23+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\48052dee-e2ed-4833-86e7-7a1aad58e465\sentry_289.py
+2026-03-13T16:53:23+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\48052dee-e2ed-4833-86e7-7a1aad58e465\sentry_289.py Ошибка: Expecting value: line 1 column 1 (char 0)
+2026-03-13T16:53:23+0300 Окно выполнения: Процесс 1: ERROR:  ["Expecting value: line 1 column 1 (char 0)"]
+2026-03-13T16:53:25+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:53:29+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:53:30+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\9f8ab816-f570-4ed4-a29d-d5adc514b30d\sentry_289.py
+2026-03-13T16:53:30+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\9f8ab816-f570-4ed4-a29d-d5adc514b30d\sentry_289.py Ошибка: Expecting value: line 1 column 1 (char 0)
+2026-03-13T16:53:30+0300 Окно выполнения: Процесс 1: ERROR:  ["Expecting value: line 1 column 1 (char 0)"]
+2026-03-13T16:53:38+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:54:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:54:06+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\4994c812-0cfa-4dbf-8653-73cc3e466c99\sentry_289.py
+2026-03-13T16:54:06+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\4994c812-0cfa-4dbf-8653-73cc3e466c99\sentry_289.py Ошибка: Expecting value: line 1 column 1 (char 0)
+2026-03-13T16:54:07+0300 Окно выполнения: Процесс 1: ERROR:  ["Expecting value: line 1 column 1 (char 0)"]
+2026-03-13T16:54:15+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:56:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T16:56:23+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fa4f282c-373b-4ed7-a052-ca695fa1ad87\sentry_289.py
+2026-03-13T16:56:23+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fa4f282c-373b-4ed7-a052-ca695fa1ad87\sentry_289.py
+2026-03-13T16:56:23+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:00:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:00:28+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\bcbf00a9-2d6d-40b3-a3f8-e8e9a36cfc66\sentry_289.py
+2026-03-13T17:00:28+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\bcbf00a9-2d6d-40b3-a3f8-e8e9a36cfc66\sentry_289.py Ошибка: 'products'
+2026-03-13T17:00:28+0300 Окно выполнения: Процесс 1: ERROR:  ["'products'"]
+2026-03-13T17:00:37+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:02:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:02:04+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\24c16231-baee-4077-a5d8-de0a2cc0709c\sentry_289.py
+2026-03-13T17:02:04+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\24c16231-baee-4077-a5d8-de0a2cc0709c\sentry_289.py Ошибка: list indices must be integers or slices, not str
+2026-03-13T17:02:04+0300 Окно выполнения: Процесс 1: ERROR:  ["list indices must be integers or slices, not str"]
+2026-03-13T17:02:12+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:02:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:02:59+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\911a7e52-7037-45ab-b890-5ac1411a88ea\sentry_289.py
+2026-03-13T17:03:04+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\911a7e52-7037-45ab-b890-5ac1411a88ea\sentry_289.py
+2026-03-13T17:03:05+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:06:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:06:56+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\5dcbf428-2d5e-4912-8452-67fe773a4bac\sentry_289.py
+2026-03-13T17:07:05+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\5dcbf428-2d5e-4912-8452-67fe773a4bac\sentry_289.py
+2026-03-13T17:07:05+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:07:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:07:19+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\c5493d34-1280-45b6-97c4-07fb8365b99e\sentry_289.py
+2026-03-13T17:07:50+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\c5493d34-1280-45b6-97c4-07fb8365b99e\sentry_289.py
+2026-03-13T17:07:50+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:08:38+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:08:39+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\f5565f4e-9954-43a7-b3e9-287b6e63f93b\sentry_289.py
+2026-03-13T17:08:39+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\f5565f4e-9954-43a7-b3e9-287b6e63f93b\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:08:40+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:08:42+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:13:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:13:35+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"10\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:13:36+0300 Окно выполнения: Процесс 1: ERROR:  ["stderr:","  File \"C:\\Users\\never\\OneDrive\\Документы\\6 семестр\\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\\resource\\a5dfeae0-509f-4b9e-8cf7-c7703cc53dcb\\sentry_289.py\", line 79\r\n    .append()\r\n    ^\r\nSyntaxError: invalid syntax\r\n"]
+2026-03-13T17:13:44+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:17:25+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:17:26+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"11\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:17:27+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\676682a3-6f80-451c-8a89-ac7bf2e6e3d3\sentry_289.py
+2026-03-13T17:17:27+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\676682a3-6f80-451c-8a89-ac7bf2e6e3d3\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:17:27+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:17:35+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:17:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:17:53+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"12\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:17:54+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6914d4d1-9aa9-4aef-8858-7a97412b3b22\sentry_289.py
+2026-03-13T17:17:54+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6914d4d1-9aa9-4aef-8858-7a97412b3b22\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:17:54+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:17:58+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:18:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:18:18+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"13\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:18:18+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\63fd64d7-9c3f-4e56-9975-43b2f166156a\sentry_289.py
+2026-03-13T17:18:18+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\63fd64d7-9c3f-4e56-9975-43b2f166156a\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:18:18+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:18:23+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:18:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:18:35+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"14\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:18:36+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\b3bfe38c-67c0-4f94-9462-5121d7eb5f23\sentry_289.py
+2026-03-13T17:18:36+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\b3bfe38c-67c0-4f94-9462-5121d7eb5f23\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:18:36+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:18:40+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:07+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"15\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:19:07+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\173967ff-541c-4f9b-835c-704cb889b4c1\sentry_289.py
+2026-03-13T17:19:07+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\173967ff-541c-4f9b-835c-704cb889b4c1\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:19:07+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:19:10+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:20+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"16\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:19:21+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\ea0b7893-7bad-4aaf-b561-c450111c33c7\sentry_289.py
+2026-03-13T17:19:21+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\ea0b7893-7bad-4aaf-b561-c450111c33c7\sentry_289.py Ошибка: string indices must be integers, not 'str'
+2026-03-13T17:19:21+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-13T17:19:28+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:36+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"17\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:19:37+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\47218e8e-f739-4215-aebe-0d6b3b152f07\sentry_289.py
+2026-03-13T17:19:40+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\47218e8e-f739-4215-aebe-0d6b3b152f07\sentry_289.py
+2026-03-13T17:19:41+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:19:57+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"18\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:19:58+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\4f53c262-4398-4ed9-81bc-b45f7d5752b9\sentry_289.py
+2026-03-13T17:20:04+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\4f53c262-4398-4ed9-81bc-b45f7d5752b9\sentry_289.py
+2026-03-13T17:20:05+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:21:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:21:03+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"19\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:21:03+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3956daf9-dd8c-4c1a-a3ca-a1c20a1f99f6\sentry_289.py
+2026-03-13T17:21:09+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3956daf9-dd8c-4c1a-a3ca-a1c20a1f99f6\sentry_289.py
+2026-03-13T17:21:09+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:21:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:21:23+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"20\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:21:23+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\ed3415d5-a4cc-471b-af4b-e96a46497930\sentry_289.py
+2026-03-13T17:21:27+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\ed3415d5-a4cc-471b-af4b-e96a46497930\sentry_289.py
+2026-03-13T17:21:28+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:33:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:33:12+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"21\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:33:12+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\50a084a0-22bd-4c45-9d21-818a814c483e\sentry_289.py
+2026-03-13T17:33:12+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\50a084a0-22bd-4c45-9d21-818a814c483e\sentry_289.py Ошибка: unhashable type: 'dict'
+2026-03-13T17:33:13+0300 Окно выполнения: Процесс 1: ERROR:  ["unhashable type: 'dict'"]
+2026-03-13T17:33:19+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:33:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:33:41+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"22\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:33:41+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6df1cc09-3c72-413c-a37e-ec016068b99d\sentry_289.py
+2026-03-13T17:33:41+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6df1cc09-3c72-413c-a37e-ec016068b99d\sentry_289.py Ошибка: unhashable type: 'dict'
+2026-03-13T17:33:41+0300 Окно выполнения: Процесс 1: ERROR:  ["unhashable type: 'dict'"]
+2026-03-13T17:33:43+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:33:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:33:52+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"23\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:33:53+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fd49be8d-3b53-4a1c-951b-932a83f97d25\sentry_289.py
+2026-03-13T17:33:53+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fd49be8d-3b53-4a1c-951b-932a83f97d25\sentry_289.py Ошибка: unhashable type: 'dict'
+2026-03-13T17:33:53+0300 Окно выполнения: Процесс 1: ERROR:  ["unhashable type: 'dict'"]
+2026-03-13T17:33:58+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:34:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:34:05+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"24\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:34:06+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\579ab7ce-29b4-4e98-901a-8f8ffa6751ec\sentry_289.py
+2026-03-13T17:34:06+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\579ab7ce-29b4-4e98-901a-8f8ffa6751ec\sentry_289.py
+2026-03-13T17:34:06+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:34:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:34:28+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"24\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:34:28+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\a975b302-daa7-4242-928c-aedd0abd948b\sentry_289.py
+2026-03-13T17:34:28+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\a975b302-daa7-4242-928c-aedd0abd948b\sentry_289.py Ошибка: unhashable type: 'dict'
+2026-03-13T17:34:28+0300 Окно выполнения: Процесс 1: ERROR:  ["unhashable type: 'dict'"]
+2026-03-13T17:34:45+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:34:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:34:54+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"25\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:34:54+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\0c8dd824-9251-4943-8e00-61d1d1a4f3f2\sentry_289.py
+2026-03-13T17:34:54+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\0c8dd824-9251-4943-8e00-61d1d1a4f3f2\sentry_289.py
+2026-03-13T17:34:54+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:35:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:35:43+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"25\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:35:44+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\7354947f-7df6-4b95-806d-e74d998e28a4\sentry_289.py
+2026-03-13T17:36:03+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\7354947f-7df6-4b95-806d-e74d998e28a4\sentry_289.py
+2026-03-13T17:36:04+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:44:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:44:27+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"26\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:44:27+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3b8860c4-02dd-44fe-87ca-850145726413\sentry_289.py
+2026-03-13T17:44:32+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3b8860c4-02dd-44fe-87ca-850145726413\sentry_289.py
+2026-03-13T17:44:32+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:44:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T17:44:40+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"27\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T17:44:40+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6d8d88a2-6396-4544-a05e-a3e0602d81ff\sentry_289.py
+2026-03-13T17:44:46+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6d8d88a2-6396-4544-a05e-a3e0602d81ff\sentry_289.py
+2026-03-13T17:44:46+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:07:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:07:09+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"28\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:07:09+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6da5da70-6578-4b23-b94c-6211258f08c5\sentry_289.py
+2026-03-13T18:07:20+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6da5da70-6578-4b23-b94c-6211258f08c5\sentry_289.py
+2026-03-13T18:07:21+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:07:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:07:25+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"29\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:07:25+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\1eae2269-2b08-4b5a-b1a7-2b50054e1490\sentry_289.py
+2026-03-13T18:07:33+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\1eae2269-2b08-4b5a-b1a7-2b50054e1490\sentry_289.py
+2026-03-13T18:07:34+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:08:16+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:08:17+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"30\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:08:18+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\46d40c87-edf5-4e82-b04f-aa1803b1dc1e\sentry_289.py
+2026-03-13T18:08:23+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\46d40c87-edf5-4e82-b04f-aa1803b1dc1e\sentry_289.py
+2026-03-13T18:08:24+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:16:33+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:16:34+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"31\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:16:35+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\73b0cc11-b37e-4faf-a994-ecd95f655371\sentry_289.py
+2026-03-13T18:16:45+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\73b0cc11-b37e-4faf-a994-ecd95f655371\sentry_289.py
+2026-03-13T18:16:46+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:24:01+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:24:02+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"32\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:24:02+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\36c2fa43-51d7-4a5a-9b99-24407c87237d\sentry_289.py
+2026-03-13T18:24:02+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\36c2fa43-51d7-4a5a-9b99-24407c87237d\sentry_289.py Ошибка: list index out of range
+2026-03-13T18:24:03+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-13T18:24:06+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:24:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:24:18+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"33\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:24:18+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3d8c6da7-c3c6-47c2-93ef-d21b22e59ace\sentry_289.py
+2026-03-13T18:24:22+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3d8c6da7-c3c6-47c2-93ef-d21b22e59ace\sentry_289.py
+2026-03-13T18:24:22+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:34:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:34:26+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"34\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:34:27+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\4eea0d07-6932-4422-a967-019837189b17\sentry_289.py
+2026-03-13T18:34:27+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\4eea0d07-6932-4422-a967-019837189b17\sentry_289.py Ошибка: 'dict' object has no attribute 'append'
+2026-03-13T18:34:27+0300 Окно выполнения: Процесс 1: ERROR:  ["'dict' object has no attribute 'append'"]
+2026-03-13T18:34:33+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:34:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:34:53+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"35\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:34:54+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\5578f5bc-f345-4fc7-8f28-bb8792e32181\sentry_289.py
+2026-03-13T18:34:54+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\5578f5bc-f345-4fc7-8f28-bb8792e32181\sentry_289.py Ошибка: 'dict' object has no attribute 'append'
+2026-03-13T18:34:55+0300 Окно выполнения: Процесс 1: ERROR:  ["'dict' object has no attribute 'append'"]
+2026-03-13T18:34:57+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:35:09+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:35:10+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"36\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:35:11+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\8807ceb3-ef5a-45cb-ab36-5ee8a4477e59\sentry_289.py
+2026-03-13T18:35:19+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:35:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:35:41+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"37\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:35:42+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3eddb2f7-583f-4aa9-b255-9e4a71f49a05\sentry_289.py
+2026-03-13T18:35:48+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\3eddb2f7-583f-4aa9-b255-9e4a71f49a05\sentry_289.py
+2026-03-13T18:35:49+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:35:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:35:55+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"38\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:35:56+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\e9234c91-4bcc-4dd4-a498-8db63bb7bcb7\sentry_289.py
+2026-03-13T18:36:23+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\e9234c91-4bcc-4dd4-a498-8db63bb7bcb7\sentry_289.py
+2026-03-13T18:36:23+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:36:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:36:55+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"39\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:36:56+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\b777d92e-dfef-445d-950e-4854170df639\sentry_289.py
+2026-03-13T18:37:02+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\b777d92e-dfef-445d-950e-4854170df639\sentry_289.py
+2026-03-13T18:37:02+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:38:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:38:41+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"40\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:38:42+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\a0336145-6689-4624-8b0b-7449abdf1a00\sentry_289.py
+2026-03-13T18:38:56+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:39:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:39:06+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"41\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:39:07+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\d26c0570-617b-4320-b908-8ab93a40e84b\sentry_289.py
+2026-03-13T18:39:13+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:39:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:39:26+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"42\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:39:26+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\8790d3c0-6837-4939-8988-82e2fb6950b8\sentry_289.py
+2026-03-13T18:39:32+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\8790d3c0-6837-4939-8988-82e2fb6950b8\sentry_289.py
+2026-03-13T18:39:32+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:44:36+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:44:38+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"43\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:44:39+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\d8f10984-2924-4845-81ad-dbd43d2a719e\sentry_289.py
+2026-03-13T18:44:39+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\d8f10984-2924-4845-81ad-dbd43d2a719e\sentry_289.py Ошибка: 'dict' object has no attribute 'sort'
+2026-03-13T18:44:39+0300 Окно выполнения: Процесс 1: ERROR:  ["'dict' object has no attribute 'sort'"]
+2026-03-13T18:44:43+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:47:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:47:28+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"44\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:47:29+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\a3f96d0a-e75b-4e6b-805b-d089b29e1d77\sentry_289.py
+2026-03-13T18:47:35+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\a3f96d0a-e75b-4e6b-805b-d089b29e1d77\sentry_289.py
+2026-03-13T18:47:36+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:48:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:48:20+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"45\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:48:21+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6e8dfb42-58a2-4456-b2da-37760e47cac3\sentry_289.py
+2026-03-13T18:48:26+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\6e8dfb42-58a2-4456-b2da-37760e47cac3\sentry_289.py
+2026-03-13T18:48:27+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:56:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T18:56:58+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"46\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T18:56:59+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\92145f1e-a9ae-4328-a52b-f015785cb030\sentry_289.py
+2026-03-13T18:57:06+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\92145f1e-a9ae-4328-a52b-f015785cb030\sentry_289.py
+2026-03-13T18:57:06+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:13:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:13:45+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"47\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T19:13:46+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\f9e85c65-650a-4b6c-ae26-70af8e693001\sentry_289.py
+2026-03-13T19:13:50+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\f9e85c65-650a-4b6c-ae26-70af8e693001\sentry_289.py
+2026-03-13T19:13:51+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:15:09+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:15:10+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"48\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T19:15:11+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fb8d19f9-18ce-4a9b-94cc-fad73b99c5d1\sentry_289.py
+2026-03-13T19:15:11+0300 ERROR: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fb8d19f9-18ce-4a9b-94cc-fad73b99c5d1\sentry_289.py Ошибка: name 'category_revenue' is not defined
+2026-03-13T19:15:12+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'category_revenue' is not defined"]
+2026-03-13T19:15:16+0300 ERROR: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:16:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:16:36+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"49\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T19:16:37+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\883419fc-0b49-4077-a48f-c906e5b98700\sentry_289.py
+2026-03-13T19:16:58+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\883419fc-0b49-4077-a48f-c906e5b98700\sentry_289.py
+2026-03-13T19:16:59+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:17:07+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:17:08+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"50\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T19:17:09+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\100ce86f-74cb-4c3f-9137-b05e2d46b88e\sentry_289.py
+2026-03-13T19:17:33+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\100ce86f-74cb-4c3f-9137-b05e2d46b88e\sentry_289.py
+2026-03-13T19:17:34+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:21:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-13T19:21:01+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"51\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-13T19:21:02+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\9e2a865d-c758-4e09-a357-47e56e9967b3\sentry_289.py
+2026-03-13T19:21:17+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\9e2a865d-c758-4e09-a357-47e56e9967b3\sentry_289.py
+2026-03-13T19:21:18+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json

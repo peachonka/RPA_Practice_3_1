@@ -1,0 +1,5 @@
+2026-03-14T17:21:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
+2026-03-14T17:21:23+0300 Окно выполнения: Процесс 1: ERROR:  ["Couldn't recognize \"14\" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda"]
+2026-03-14T17:21:23+0300 INFO: Старт робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fef29810-07ad-495d-b03c-aa5d379fac41\sentry_289.py
+2026-03-14T17:21:33+0300 INFO: Завершение работы робота: C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\resource\fef29810-07ad-495d-b03c-aa5d379fac41\sentry_289.py
+2026-03-14T17:21:33+0300 INFO: Завершение выполнения процесса. C:\Users\never\OneDrive\Документы\6 семестр\PR3_Kholodchenko_RPA_Struct_ Problem1_var32\process\Процесс 1.json
